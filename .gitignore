@@ -3,4 +3,4 @@
 !*.c
 !*.cpp
 !.gitignore
-.vscode/
+.vscode
